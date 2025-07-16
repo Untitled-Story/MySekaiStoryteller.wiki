@@ -248,7 +248,7 @@ Make the specified character on the stage execute an action.
 | motion | string | The physical action |
 | facial | string | The facial action |
 
-### Move Move the character
+### Move | Move the character
 
 Make the specified character on the stage move.
 
