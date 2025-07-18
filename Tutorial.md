@@ -60,7 +60,7 @@ The latter two fields correspond to your story title and story version respectiv
 ```json
 {
   "$schema": "https://raw.githubusercontent.com/GuangChen2333/MySekaiStoryteller/refs/heads/master/sekai-story.schema.json",
-  "title": "Hello World"
+  "title": "Hello World",
   ...
 }
 ```
