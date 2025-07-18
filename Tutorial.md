@@ -54,14 +54,13 @@ Next, start writing your `hello.sekai-story.json`.
 
 ### 1. Metadata
 
-Metadata, in the current version, refers to the `$schema`, `title`, and `version` fields. The first field is provided for the editor to automatically set the schema.
+Metadata, in the current version, refers to the `$schema` and `title` fields. The first field is provided for the editor to automatically set the schema.
 The latter two fields correspond to your story title and story version respectively. Write as follows:
 
 ```json
 {
   "$schema": "https://raw.githubusercontent.com/GuangChen2333/MySekaiStoryteller/refs/heads/master/sekai-story.schema.json",
-  "title": "Hello World",
-  "version": "v0.1.0",
+  "title": "Hello World"
   ...
 }
 ```
