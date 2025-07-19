@@ -14,6 +14,8 @@ In the design phase, the concept that all operations are based on Snippets was e
 - Move (Move the character)
 - Motion (Execute the character's action)
 - Telop (Announcement)
+- BlackIn (Fade in from black)  
+- BlackOut (Fade out to black)
 
 Next, let's step into the world of MySekaiStoryteller step by step through these Snippets.
 
@@ -296,3 +298,15 @@ Show the dialogue box UI.
 | Parameter | Type | Remarks |
 |---------|--------|------|
 | content | string | The announcement content |
+
+### BlackIn | Fade in from black
+
+| Parameter | Type | Remarks |
+|---------|--------|------|
+| time | number | Duration |
+
+### BlackOut | Fade out to black
+
+| Parameter | Type | Remarks |
+|---------|--------|------|
+| time | number | Duration |
