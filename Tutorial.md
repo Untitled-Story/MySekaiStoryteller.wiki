@@ -303,10 +303,10 @@ Show the dialogue box UI.
 
 | Parameter | Type | Remarks |
 |---------|--------|------|
-| time | number | Duration |
+| duration | number | Duration |
 
 ### BlackOut | Fade out to black
 
 | Parameter | Type | Remarks |
 |---------|--------|------|
-| time | number | Duration |
+| duration | number | Duration |
