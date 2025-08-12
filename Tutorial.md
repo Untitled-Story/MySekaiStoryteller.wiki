@@ -1,4 +1,3 @@
-```
 Welcome to the tutorial section of MySekaiStoryteller. Next, we will learn all the core content of this program.
 
 ## I. Overview
