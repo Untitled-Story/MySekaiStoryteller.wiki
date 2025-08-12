@@ -355,4 +355,3 @@ Displays the dialogue box UI for dialogue.
 | Parameter | Type   | Remarks       |
 |-----------|--------|---------------|
 | duration  | number | Duration time |
-```
